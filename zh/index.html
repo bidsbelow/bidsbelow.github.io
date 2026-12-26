@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bids Below：前100大加密货币的买单</title>
+<meta name="description" content="前100大加密货币现价附近有多少资金挂在买单和卖单中，每小时更新。">
+<meta property="og:title" content="Bids Below：前100大加密货币的买单">
+<meta property="og:description" content="前100大加密货币现价附近有多少资金挂在买单和卖单中，每小时更新。">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<link rel="alternate" hreflang="en" href="https://bidsbelow.github.io/">
+<link rel="alternate" hreflang="ru" href="https://bidsbelow.github.io/ru/">
+<link rel="alternate" hreflang="zh-Hans" href="https://bidsbelow.github.io/zh/">
+<link rel="canonical" href="https://bidsbelow.github.io/zh/">
+<meta property="og:url" content="https://bidsbelow.github.io/zh/">
+<meta property="og:image" content="https://bidsbelow.github.io/og.png">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="preload" href="../fonts/sofia-sans-extra-condensed-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<header>
+  <a class="name" href="./">Bids Below</a>
+  <nav><a href="#faq">常见问题</a></nav>
+  <div class="langs"><a href="../" hreflang="en" lang="en">English</a> <a href="../ru/" hreflang="ru" lang="ru">Русский</a> <a href="../zh/" hreflang="zh-Hans" lang="zh-Hans" aria-current="true">中文</a></div>
+  <button type="button" id="theme" aria-label="深色或浅色" title="深色或浅色"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="10" cy="10" r="7.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 2.75a7.25 7.25 0 0 1 0 14.5z" fill="currentColor"/></svg></button>
+</header>
+<main>
+  <h1 id="h1">前100大币种的现价下方，有多少资金在等待买入</h1>
+  <p id="sub">&nbsp;</p>
+  <p id="legend">密度50为该币种的常态，数值越高，交易越密集。<span>色带中每格代表一周，颜色越<i class="lt">深</i><i class="dk">亮</i>越密集。</span></p>
+  <div id="bar">
+    <input id="find" type="search" placeholder="查找币种" aria-label="查找币种" autocomplete="off" spellcheck="false">
+    <p id="hint"></p>
+    <p id="state" role="status"></p>
+  </div>
+  <table id="t"><thead><tr id="cols"></tr></thead><tbody id="rows"></tbody></table>
+  <p id="empty" hidden></p>
+  <noscript><p>表格需要启用 JavaScript。</p></noscript>
+  <section id="faq"><h2>常见问题</h2>
+  <div class="qa">
+<div><h3>本站显示什么？</h3><p>针对前100大加密货币，显示现价附近的买单中有多少资金、卖单中有多少资金，以及与该币种过去一年相比，当前交易有多密集。</p></div>
+<div><h3>买单说明了什么？</h3><p>说明在价格明显下跌之前，市场能承接多少抛售。“相对BTC”是与比特币比较，“占市值”是把这笔资金与全部流通币的价值作比较。</p></div>
+<div><h3>密度是什么？</h3><p>0到100之间的数值。50表示该币种的交易处于常态，数值越高，说明与其自身过去一年相比，交易越压缩、越密集。</p></div>
+<div><h3>数值高就是买入信号吗？</h3><p>不是。我们用多年的历史数据检验过这两项指标，没有发现它们与之后的价格走势有可靠联系。这里展示的是市场状况，不构成投资建议。</p></div>
+<div><h3>数值是怎样计算的？</h3><p>计算方法不公开。我们只使用公开的市场数据，每个币种的密度只与其自身历史比较，所有数值每小时重新计算一次。</p></div>
+<div><h3>挂单可能是假的吗？</h3><p>可能。任何挂单都可以随时撤销，有些挂单只是做样子。数值大并不代表任何保证。</p></div>
+<div><h3>为什么找不到某个币种？</h3><p>本站不收录稳定币、包装代币、质押代币以及代币化的股票和基金。在我们所用的交易所里几乎没有挂单的币种也不收录，例如主要在自家交易所交易的平台币。</p></div>
+<div><h3>这是 CoinMarketBook 吗？</h3><p>不是。CoinMarketBook.cc 已经关闭。本站受其创意启发，但网站、数据和计算均与其无关。</p></div>
+  </div></section>
+  
+</main>
+<footer>
+  <p>订单簿与历史行情：Binance, Kraken, Bitstamp、Gate。包含 Binance 的数据（API market data 与 Binance Vision），经汇总和重新计算，采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans" rel="license noopener">CC BY-NC-SA 4.0</a> 许可；本站数值适用相同许可。市值：<a href="https://www.coingecko.com" rel="noopener">Data provided by CoinGecko</a>。 上述公司均未运营或认可本站。</p>
+  <p><a href="https://github.com/bidsbelow/bidsbelow.github.io/issues" rel="noopener">报告错误</a></p>
+</footer>
+<script type="application/json" id="tx">{"h1": "前{n}大币种的现价下方，有{b}在等待买入", "sub": "这是现价附近买单中的资金总额。现价上方还有{a}的卖单在等待成交。", "upd": "更新于 {t}", "late": "数据截至 {t}，新数据有所延迟。", "fail": "数据未能加载，请一分钟后刷新页面。", "hint": "点击币种可查看历史走势。", "cols": {"n": "", "s": "币种", "p": "价格（$）", "b": "买单（$）", "x": ["买", "卖"], "a": "卖单（$）", "w": "买单周变化", "r": "相对BTC", "k": "占市值", "d": "密度", "h": "过去52周"}, "tip": {"b": "现价附近买单中的资金", "a": "现价附近卖单中的资金", "x": "买单与卖单的占比", "w": "买单在7天内的变化", "r": "买单与比特币的比较", "k": "买单占市值的比例", "d": "50为该币种的常态", "n": "按市值排序"}, "share": "买 {b}，卖 {a}", "strip": "过去52周的密度，当前 {d}", "none": "列表中没有“{q}”。", "span": {"1": "1年", "3": "3年", "0": "全部"}, "span_name": "时间范围", "src": {"s": "现货", "f": "合约"}, "src_name": "买单", "above": "卖单 {a}", "dens": "密度", "usual": "50为常态", "nodens": "历史数据还不够。", "noord": "本站记录始于 {t}。", "week": "{t} 当周均价", "table": "每周数值", "date": "周", "load": "加载中…", "coinfail": "图表未能加载，请收起后重新打开。", "copied": "已复制", "cur": "{x}美元", "units": [[1000000000000.0, "万亿"], [100000000.0, "亿"], [10000.0, "万"]], "chart": "{s} 每周的价格、买单和密度。可用方向键移动读数。", "note": {"s": "现货，全部交易所", "f": "Binance 合约，最接近现价的部分"}, "loc": "zh-Hans", "up": "../"}</script>
+<script src="../app.js"></script>
+</body>
+</html>
